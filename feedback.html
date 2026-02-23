@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Feedback - Caring Hands United</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #f47c48;
+            --primary-dark: #e56732;
+            --accent: #1a6fb4;
+            --bg-soft: #f7f9fc;
+            --text-main: #1f2933;
+            --text-muted: #6b7280;
+            --card-radius: 1rem;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            color: var(--text-main);
+            background-color: #ffffff;
+        }
+        .navbar {
+            padding-top: 1rem;
+            padding-bottom: 1rem;
+        }
+        .navbar-brand {
+            font-size: 1.4rem;
+            letter-spacing: 0.03em;
+        }
+        .nav-link {
+            font-weight: 500;
+            color: var(--text-main);
+        }
+        .nav-link:hover,
+        .nav-link:focus {
+            color: var(--primary);
+        }
+        .hero {
+            background: linear-gradient(rgba(26, 111, 180, 0.9), rgba(26, 111, 180, 0.9)), url('images/feedback-senior-care.jpg') center/cover no-repeat;
+            color: #ffffff;
+            padding: 140px 0 120px;
+            text-align: left;
+            display: flex;
+            align-items: center;
+        }
+        .section-title {
+            font-weight: 700;
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
+            color: #e5effa;
+            font-size: 0.9rem;
+        }
+        .section-heading {
+            font-weight: 700;
+            margin-bottom: 0.75rem;
+        }
+        .testimonials-wrapper {
+            background-color: var(--bg-soft);
+        }
+        .testimonial {
+            background: #ffffff;
+            padding: 2rem;
+            border-radius: var(--card-radius);
+            box-shadow: 0 18px 45px rgba(15, 23, 42, 0.06);
+        }
+        .testimonial p:last-child {
+            color: var(--text-muted);
+        }
+        .primary-color {
+            background-color: #1a6fb4;
+            color: white;
+        }
+        .feedback-form {
+            background-color: #ffffff;
+            border-radius: var(--card-radius);
+            box-shadow: 0 18px 45px rgba(15, 23, 42, 0.06);
+        }
+        .form-control,
+        .form-select {
+            border-radius: 0.75rem;
+        }
+        .btn-primary {
+            background-color: var(--primary);
+            border-color: var(--primary);
+            border-radius: 999px;
+            font-weight: 600;
+        }
+        .btn-primary:hover,
+        .btn-primary:focus {
+            background-color: var(--primary-dark);
+            border-color: var(--primary-dark);
+        }
+        footer {
+            background: #0b1220;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">Caring Hands United</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+                    <li class="nav-item"><a class="nav-link" href="services.html">Our Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="recruitment.html">Staffing & Recruitment</a></li>
+                    <li class="nav-item"><a class="nav-link" href="feedback.html">User Feedback</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#testimonials">Testimonials</a></li>
+                    <li class="nav-item"><a class="nav-link" href="index.html#news">News</a></li>
+                    <li class="nav-item"><a class="nav-link" href="index.html#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-7">
+                    <p class="section-title mb-3">User Feedback</p>
+                    <h1 class="display-5 fw-bold mb-3">What People Say About Caring Hands United</h1>
+                    <p class="lead mb-0">Feedback from professionals, families and people we support helps us improve and celebrate what works well.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="testimonials" class="py-5 testimonials-wrapper">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-heading">What Others Say...</h2>
+                <p class="text-muted mb-0">A few comments from people who have worked with or been supported by us.</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="testimonial h-100 text-center">
+                        <p class="mb-3">“I would like to say a huge thank you to all the team for the consistent, calm and professional support provided.”</p>
+                        <p class="mb-0"><strong>Forensic Social Worker</strong></p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="testimonial h-100 text-center">
+                        <p class="mb-3">“Staff have built positive relationships and managed complex risks safely, enabling a successful move back into the community.”</p>
+                        <p class="mb-0"><strong>Community Psychiatric Nurse</strong></p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="testimonial h-100 text-center">
+                        <p class="mb-3">“I feel listened to and involved in decisions about my support. I am more confident and independent now.”</p>
+                        <p class="mb-0"><strong>Service User</strong></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-8 mx-auto">
+                    <div class="feedback-form p-4 p-md-5">
+                        <h2 class="text-center mb-4">Share Your Feedback</h2>
+                        <p class="text-center mb-4">Use the form below to share your experience of our services. Feedback helps us celebrate what is working well and identify areas for improvement.</p>
+                        <form class="row g-3">
+                            <div class="col-md-6">
+                                <input type="text" class="form-control" placeholder="Name (optional)">
+                            </div>
+                            <div class="col-md-6">
+                                <input type="email" class="form-control" placeholder="Email (optional)">
+                            </div>
+                            <div class="col-12">
+                                <select class="form-select">
+                                    <option selected>Feedback type</option>
+                                    <option>Service user</option>
+                                    <option>Family or carer</option>
+                                    <option>Professional</option>
+                                    <option>Other</option>
+                                </select>
+                            </div>
+                            <div class="col-12">
+                                <textarea class="form-control" rows="5" placeholder="Your feedback"></textarea>
+                            </div>
+                            <div class="col-12 text-center">
+                                <button type="submit" class="btn btn-primary">Submit Feedback</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-dark text-white py-4 text-center">
+        <p>&copy; 2026 Your Company. All rights reserved.</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Staffing And Recruitment - Caring Hands United</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #f47c48;
+            --primary-dark: #e56732;
+            --accent: #1a6fb4;
+            --bg-soft: #f7f9fc;
+            --text-main: #1f2933;
+            --text-muted: #6b7280;
+            --card-radius: 1rem;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            color: var(--text-main);
+            background-color: #ffffff;
+        }
+        .navbar {
+            padding-top: 1rem;
+            padding-bottom: 1rem;
+        }
+        .navbar-brand {
+            font-size: 1.4rem;
+            letter-spacing: 0.03em;
+        }
+        .nav-link {
+            font-weight: 500;
+            color: var(--text-main);
+        }
+        .nav-link:hover,
+        .nav-link:focus {
+            color: var(--primary);
+        }
+        .hero {
+            background: linear-gradient(rgba(26, 111, 180, 0.9), rgba(26, 111, 180, 0.9)), url('images/recruitment-senior-care.jpg') center/cover no-repeat;
+            color: #ffffff;
+            padding: 140px 0 120px;
+            text-align: left;
+            display: flex;
+            align-items: center;
+        }
+        .section-title {
+            font-weight: 700;
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
+            color: #e5effa;
+            font-size: 0.9rem;
+        }
+        .section-heading {
+            font-weight: 700;
+            margin-bottom: 0.75rem;
+        }
+        .section-intro {
+            max-width: 640px;
+            margin-bottom: 2.5rem;
+            color: #e5effa;
+        }
+        .bg-soft {
+            background-color: var(--bg-soft);
+        }
+        .info-card {
+            border-radius: var(--card-radius);
+            border: none;
+            box-shadow: 0 18px 45px rgba(15, 23, 42, 0.06);
+            background-color: #ffffff;
+        }
+        .recruit-form {
+            background-color: #ffffff;
+            border-radius: var(--card-radius);
+            box-shadow: 0 18px 45px rgba(15, 23, 42, 0.06);
+        }
+        .form-control {
+            border-radius: 0.75rem;
+        }
+        footer {
+            background: #0b1220;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">Caring Hands United</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+                    <li class="nav-item"><a class="nav-link" href="services.html">Our Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="recruitment.html">Staffing & Recruitment</a></li>
+                    <li class="nav-item"><a class="nav-link" href="feedback.html">User Feedback</a></li>
+                    <li class="nav-item"><a class="nav-link" href="feedback.html#testimonials">Testimonials</a></li>
+                    <li class="nav-item"><a class="nav-link" href="index.html#news">News</a></li>
+                    <li class="nav-item"><a class="nav-link" href="index.html#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-7">
+                    <p class="section-title mb-3">Staffing And Recruitment</p>
+                    <h1 class="display-5 fw-bold mb-3">Values-Led, Specialist Support Teams</h1>
+                    <p class="section-intro">We recruit, train and support staff who are committed to safe, recovery-focused, trauma-informed practice.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-5 bg-soft">
+        <div class="container">
+            <div class="row mb-4">
+                <div class="col-md-6">
+                    <h2 class="fw-bold mb-3">Our Workforce</h2>
+                    <p>Our teams include support workers, senior support workers and managers experienced in forensic and complex mental health support, including dual diagnosis and personality disorder.</p>
+                    <p>Staff are recruited for their values, communication skills and commitment to recovery-focused practice.</p>
+                </div>
+                <div class="col-md-6">
+                    <h2 class="fw-bold mb-3">Training And Development</h2>
+                    <p>All staff receive core training in safeguarding, mental health, risk management, de-escalation and professional boundaries, as well as service-specific training.</p>
+                    <p>Ongoing supervision, reflective practice and CPD opportunities help maintain high standards of care.</p>
+                </div>
+            </div>
+
+            <div class="row mb-4">
+                <div class="col-md-6">
+                    <div class="info-card h-100 p-4">
+                        <h3 class="h5 fw-bold mb-3">Safer Recruitment</h3>
+                        <p>Our safer recruitment processes include enhanced checks, verification of experience and detailed reference checks to ensure that only suitable people join our services.</p>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="info-card h-100 p-4">
+                        <h3 class="h5 fw-bold mb-3">Work With Us</h3>
+                        <p>If you are interested in working with us, please contact the team to discuss current vacancies or to submit your CV for future opportunities.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-md-8">
+                    <div class="recruit-form p-4 p-md-5 mt-3 mt-md-0">
+                        <h3 class="h5 fw-bold mb-3">Recruitment Enquiries</h3>
+                        <p class="mb-4">Use the form below to send a staffing or recruitment enquiry. A member of the team will contact you to discuss your interest.</p>
+                        <form class="row g-3 mt-2">
+                            <div class="col-md-6">
+                                <input type="text" class="form-control" placeholder="Name">
+                            </div>
+                            <div class="col-md-6">
+                                <input type="email" class="form-control" placeholder="Email">
+                            </div>
+                            <div class="col-12">
+                                <input type="text" class="form-control" placeholder="Role or enquiry type">
+                            </div>
+                            <div class="col-12">
+                                <textarea class="form-control" rows="4" placeholder="Tell us about your experience or requirements"></textarea>
+                            </div>
+                            <div class="col-12">
+                                <button type="submit" class="btn btn-primary">Send Enquiry</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-dark text-white py-4 text-center">
+        <p>&copy; 2026 Your Company. All rights reserved.</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
